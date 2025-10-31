@@ -2,6 +2,23 @@
 # => get data from web (html, json, xml)
 # python -m pip install beautifulsoup4
 # => parse html
+# python -m pip install requests
+# => get data from web (html, json, xml)
+# python -m pip install beautifulsoup4
+# => parse html
+# install git
+# git status => if u want to check what are the staus of files
+# git diff  => if u want to check what are the change
+# git add .
+# git commit -m "your message"
+# create repository in github
+# copy paste git code from github
+
+
+#1. change the code
+#2. git add .
+#3. git commit -m "your message"
+#4. git push
 
 import json
 import requests
